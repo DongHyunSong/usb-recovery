@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Recovered / Temp Files
+recovered/
+recovered_carver/
+recovered_full/
+*.log
+*.tmp
+temp/
+scratch/
